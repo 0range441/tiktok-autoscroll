@@ -10,7 +10,7 @@
   <circle cx="560" cy="40" r="240" fill="url(#c)"/><circle cx="600" cy="330" r="250" fill="url(#p)"/>
   <text x="40" y="66" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.4" fill="#67e8f9">PYTHON · FIREFOX</text>
   <text x="40" y="122" font-family="'Segoe UI', Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc">TikTok Autoscroll</text>
-  <text x="40" y="154" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#cbd5e1">Лента сама, руки свободны.</text>
+  <text x="40" y="154" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#cbd5e1">Работает в отдельном окне Firefox.</text>
   <g transform="translate(40 192)" font-family="'Segoe UI', Arial, sans-serif">
     <rect width="168" height="112" rx="14" fill="#111827" stroke="#334155"/>
     <text x="16" y="48" font-size="30" font-weight="700" fill="#67e8f9">2.4-3.2 с</text>
