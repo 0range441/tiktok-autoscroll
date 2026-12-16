@@ -13,13 +13,13 @@
   <text x="40" y="154" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#cbd5e1">Лента сама, руки свободны.</text>
   <g transform="translate(40 192)" font-family="'Segoe UI', Arial, sans-serif">
     <rect width="168" height="112" rx="14" fill="#111827" stroke="#334155"/>
-    <text x="16" y="48" font-size="30" font-weight="700" fill="#67e8f9">2.4–3.2 с</text>
+    <text x="16" y="48" font-size="30" font-weight="700" fill="#67e8f9">2.4-3.2 с</text>
     <text x="16" y="80" font-size="14" fill="#94a3b8">пауза перед</text><text x="16" y="99" font-size="14" fill="#94a3b8">следующим видео</text>
     <rect x="184" width="168" height="112" rx="14" fill="#111827" stroke="#334155"/>
-    <text x="200" y="48" font-size="30" font-weight="700" fill="#f9a8d4">4–6</text>
+    <text x="200" y="48" font-size="30" font-weight="700" fill="#f9a8d4">4-6</text>
     <text x="200" y="80" font-size="14" fill="#94a3b8">видео до</text><text x="200" y="99" font-size="14" fill="#94a3b8">полного досмотра</text>
     <rect x="368" width="168" height="112" rx="14" fill="#111827" stroke="#334155"/>
-    <text x="384" y="48" font-size="30" font-weight="700" fill="#a5f3fc">5–7</text>
+    <text x="384" y="48" font-size="30" font-weight="700" fill="#a5f3fc">5-7</text>
     <text x="384" y="80" font-size="14" fill="#94a3b8">видео до</text><text x="384" y="99" font-size="14" fill="#94a3b8">редкого лайка</text>
   </g>
   <text x="40" y="338" font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#94a3b8">run.cmd  ·  Python 3.9+  ·  Firefox</text>
