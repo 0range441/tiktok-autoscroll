@@ -1,0 +1,7 @@
+# Локальные данные: профиль Firefox, журналы и служебные файлы
+profile/
+logs/
+__pycache__/
+*.pyc
+firefox.pid
+STOP
