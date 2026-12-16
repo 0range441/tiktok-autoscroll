@@ -25,6 +25,6 @@
   </g>
   <text x="64" y="92" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="3" fill="#67e8f9">PYTHON · FIREFOX BIDI · WINDOWS</text>
   <text x="64" y="176" font-family="'Segoe UI', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="1" fill="#f8fafc">TIKTOK AUTOSCROLL</text>
-  <text x="66" y="225" font-family="'Segoe UI', Arial, sans-serif" font-size="23" fill="#cbd5e1">Листает ленту, досматривает и лайкает. Ищет слова в описаниях — комменты не пишет.</text>
-  <text x="66" y="263" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#f9a8d4">случайные паузы  ·  пауза 2.4–3.2 с  ·  MIT</text>
+  <text x="66" y="225" font-family="'Segoe UI', Arial, sans-serif" font-size="23" fill="#cbd5e1">Листает ленту, досматривает и лайкает. Ищет слова в описаниях . комменты не пишет.</text>
+  <text x="66" y="263" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#f9a8d4">случайные паузы  ·  пауза 2.4-3.2 с  ·  MIT</text>
 </svg>
